@@ -1,0 +1,126 @@
+---
+interface Props {
+    number: string;
+    name: string;
+    description: string;
+    status: string;
+    href: string;
+}
+
+const { number, name, description, status, href } = Astro.props;
+---
+
+<article class="project-card">
+    <div class="project-number">{number}</div>
+
+    <div class="project-info">
+        <div class="project-topline">
+            <span>{status}</span>
+        </div>
+
+        <h3>
+            {name}
+            <span>.</span>
+        </h3>
+
+        <p>{description}</p>
+
+        <a href={href} class="text-link">
+            EXPLORE PROJECT <span>↗</span>
+        </a>
+    </div>
+
+    <div class="project-visual" aria-hidden="true">
+        <span class="visual-symbol">奏</span>
+        <span class="visual-caption">A SYSTEM OF MY OWN</span>
+    </div>
+</article>
+
+<style>
+    .project-number,
+    .project-topline,
+    .text-link,
+    .visual-caption {
+        font-family: var(--mono);
+        font-size: 9px;
+        letter-spacing: 0.09em;
+    }
+
+    .project-card {
+        display: grid;
+        grid-template-columns: 60px 1fr 0.85fr;
+        gap: 25px;
+        padding: 35px 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .project-number {
+        color: var(--accent);
+        padding-top: 5px;
+    }
+
+    .project-topline,
+    .entry-meta {
+        display: flex;
+        gap: 20px;
+        color: var(--muted);
+    }
+
+    .project-info h3 {
+        font-family: var(--serif);
+        font-weight: 400;
+        font-size: 44px;
+        letter-spacing: -0.05em;
+        margin: 22px 0 5px;
+    }
+
+    .project-info h3 span {
+        color: var(--accent);
+    }
+
+    .project-info > p {
+        max-width: 340px;
+        margin-bottom: 28px;
+        color: #77736b;
+        font-size: 13px;
+        line-height: 1.9;
+    }
+
+    .project-visual {
+        min-height: 220px;
+        background: #292923;
+        color: var(--paper);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .visual-symbol {
+        font-family: var(--serif);
+        font-size: 100px;
+        color: #d3a183;
+        font-style: italic;
+    }
+
+    .visual-caption {
+        position: absolute;
+        bottom: 16px;
+        right: 16px;
+        color: #a9a69d;
+    }
+
+    @media (max-width: 700px) {
+        .project-card {
+            grid-template-columns: 35px 1fr;
+        }
+
+        .project-visual {
+            grid-column: 2;
+            min-height: 180px;
+        }
+    }
+</style>

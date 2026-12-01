@@ -1,0 +1,185 @@
+
+---
+import "../styles/global.css";
+import BaseLayout from "../layouts/BaseLayout.astro";
+import Header from "../components/Header.astro";
+
+const entries = [
+    {
+        number: "001",
+        date: "NOV 2026",
+        category: "NOTES",
+        title: "The beginning of something.",
+        description:
+            "Every project has a process. A long road it follows to get where it is. This is where you find documentations and archives of the process I took.",
+    },
+];
+---
+
+<BaseLayout
+    title="Journal — Atelier Zero"
+    description="Notes, experiments, and thoughts from Atelier Zero."
+>
+    <Header />
+
+    <main class="journal-page">
+        <section class="journal-hero">
+            <p class="eyebrow">A COLLECTION OF THOUGHTS / 01</p>
+            <h1>Field <em>Notes.</em></h1>
+            <p class="intro">
+                Thoughts, experiments, discoveries and whatnot that led to the project being the way it is...
+            </p>
+        </section>
+
+        <section class="entries">
+            <div class="section-heading">
+                <span>THE ARCHIVE</span>
+                <span>{entries.length.toString().padStart(2, "0")} ENTRIES</span>
+            </div>
+
+            {entries.map((entry) => (
+                <article class="entry">
+                    <span class="entry-number">{entry.number}</span>
+
+                    <div class="entry-content">
+                        <div class="entry-meta">
+                            <span>{entry.category}</span>
+                            <span>{entry.date}</span>
+                        </div>
+
+                        <h2>{entry.title}</h2>
+                        <p>{entry.description}</p>
+                    </div>
+
+                    <span class="entry-mark">↗</span>
+                </article>
+            ))}
+        </section>
+
+        <footer class="journal-footer">
+            <p>MORE THOUGHTS, WHEN THEY ARRIVE.</p>
+            <a href={import.meta.env.BASE_URL}>← BACK TO ATELIER ZERO</a>
+        </footer>
+    </main>
+</BaseLayout>
+
+<style>
+    .journal-page {
+        max-width: 1200px;
+        margin: 0 auto;
+    }
+
+    .journal-hero {
+        padding: 110px 7% 100px;
+    }
+
+    .eyebrow,
+    .section-heading,
+    .entry-number,
+    .entry-meta,
+    .journal-footer {
+        font-family: var(--mono);
+        font-size: 9px;
+        letter-spacing: 0.09em;
+        color: var(--muted);
+    }
+
+    .journal-hero h1 {
+        font-family: var(--serif);
+        font-size: clamp(60px, 10vw, 112px);
+        font-weight: 400;
+        letter-spacing: -0.06em;
+        line-height: 1;
+        margin: 35px 0;
+    }
+
+    .journal-hero h1 em {
+        color: var(--accent);
+        font-weight: 400;
+    }
+
+    .intro {
+        max-width: 390px;
+        margin-left: auto;
+        font-size: 13px;
+        line-height: 1.9;
+        color: var(--muted);
+    }
+
+    .entries {
+        padding: 0 7%;
+    }
+
+    .section-heading {
+        display: flex;
+        justify-content: space-between;
+        padding: 16px 0;
+        border-top: 1px solid var(--line);
+        border-bottom: 1px solid var(--line);
+    }
+
+    .entry {
+        display: grid;
+        grid-template-columns: 60px 1fr 20px;
+        gap: 25px;
+        padding: 35px 0;
+        border-bottom: 1px solid var(--line);
+        align-items: start;
+    }
+
+    .entry-number {
+        padding-top: 5px;
+    }
+
+    .entry-meta {
+        display: flex;
+        gap: 20px;
+    }
+
+    .entry h2 {
+        font-family: var(--serif);
+        font-size: clamp(25px, 4vw, 38px);
+        font-weight: 400;
+        margin: 15px 0 10px;
+    }
+
+    .entry-content p {
+        max-width: 500px;
+        color: var(--muted);
+        font-size: 12px;
+        line-height: 1.9;
+        margin: 0;
+    }
+
+    .entry-mark {
+        color: var(--accent);
+        font-size: 16px;
+    }
+
+    .journal-footer {
+        display: flex;
+        justify-content: space-between;
+        gap: 20px;
+        padding: 55px 7%;
+    }
+
+    .journal-footer a {
+        color: var(--ink);
+    }
+
+    @media (max-width: 700px) {
+        .journal-hero {
+            padding-top: 80px;
+        }
+
+        .entry {
+            grid-template-columns: 35px 1fr 15px;
+            gap: 12px;
+        }
+
+        .journal-footer {
+            flex-direction: column;
+        }
+    }
+</style>
+

@@ -1,0 +1,63 @@
+
+:root {
+    font-family: "Inter", "Helvetica Neue", sans-serif;
+    color: #25241f;
+    background: #eae7df;
+
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+
+    /* Atelier Zero — Design Tokens */
+
+    --paper: #eae7df;
+    --ink: #25241f;
+    --muted: #89857c;
+    --line: #cfcbc1;
+    --accent: #a76d4e;
+
+    /* Typography */
+
+    --serif: "Bodoni Moda", serif;
+    --mono: "JetBrains Mono", "SFMono-Regular", Consolas, monospace;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Accessibility */
+
+:focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 4px;
+}
+
+/* Reduced motion */
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
+
