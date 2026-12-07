@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atelier Zero</title>
+  <meta name="description" content="Atelier Zero — A personal space for engineering, software, experiments and thoughts.">
+  <meta name="theme-color" content="#ebe8e0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#161513" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    document.documentElement.classList.add('js');
+    try { var t = localStorage.getItem('az.theme'); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body data-root="">
+
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="wordmark" href="./">Atelier—Zero<i>.</i></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#work">Projects</a>
+        <a href="journal/">Journal</a>
+        <a href="about/">About</a>
+        <button class="theme" type="button" aria-label="Toggle light and dark theme">
+          <svg viewBox="0 0 16 16" width="16" height="16" aria-hidden="true"><circle cx="8" cy="8" r="6.25" fill="none" stroke="currentColor" stroke-width="1.25"/><path d="M8 1.75a6.25 6.25 0 0 1 0 12.5z" fill="currentColor"/></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="ring" aria-hidden="true">
+        <svg viewBox="0 0 400 400" fill="none">
+          <circle cx="200" cy="200" r="199" stroke="currentColor" stroke-width="1" vector-effect="non-scaling-stroke"/>
+          <circle cx="200" cy="200" r="150" stroke="currentColor" stroke-width="1" stroke-dasharray="2 6" vector-effect="non-scaling-stroke" opacity=".7"/>
+          <g class="orbit"><circle cx="200" cy="1" r="4.5" fill="var(--accent)"/></g>
+        </svg>
+      </div>
+      <div class="wrap">
+        <p class="eyebrow">Dreaming a simple dream</p>
+        <h1 class="hero-title">Atelier <em>Zero</em></h1>
+        <div class="hero-foot">
+          <p class="hero-sub">Building upon an idea.</p>
+          <a class="cta" href="about/">A little about me <span aria-hidden="true">↗</span></a>
+        </div>
+        <p class="hero-meta eyebrow"><span>Made with dependence</span><span>001 — ∞</span></p>
+      </div>
+    </section>
+
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <h2>Current <em>Endeavours</em></h2>
+        </div>
+
+        <article class="project reveal" id="kana">
+          <div class="project-info">
+            <p class="eyebrow project-meta"><span class="num">01</span><span class="status">In development</span></p>
+            <h3>Kana.</h3>
+            <p class="project-desc">A desktop shell built around the theme of cyberpunk, made with Quickshell, Qt and C++. Neon-edged panels, terminal-grade type and all of my favourite packages woven into one single shell.</p>
+            <a class="cta" href="#kana">Explore project <span aria-hidden="true">↗</span></a>
+          </div>
+          <figure class="project-art">
+            <div class="frame">
+              <svg viewBox="0 0 520 330" role="img" aria-label="Line drawing of the Kana desktop shell: a top bar, two overlapping windows and a dock" fill="none" stroke-width="1" font-family="var(--mono)" font-size="8" letter-spacing="1.2">
+                <!-- chamfered screen -->
+                <polygon points="0,0 496,0 520,24 520,330 24,330 0,306" stroke="var(--ink-3)"/>
+                <!-- top bar -->
+                <line x1="0" y1="34" x2="520" y2="34" stroke="var(--rule)"/>
+                <rect x="18" y="13" width="10" height="8" fill="var(--accent)" stroke="none"/>
+                <rect x="34" y="13" width="10" height="8" stroke="var(--ink-3)"/>
+                <rect x="50" y="13" width="10" height="8" stroke="var(--ink-3)"/>
+                <text x="260" y="21" text-anchor="middle" fill="var(--ink-3)" stroke="none">KANA / SHELL</text>
+                <text x="470" y="21" text-anchor="end" fill="var(--ink-3)" stroke="none">23:04</text>
+                <rect x="478" y="13" width="18" height="8" stroke="var(--ink-3)"/>
+                <rect x="480" y="15" width="11" height="4" fill="var(--ink-3)" stroke="none"/>
+                <!-- window A -->
+                <rect x="34" y="62" width="250" height="172" fill="var(--bg-2)" stroke="var(--ink-3)"/>
+                <line x1="34" y1="82" x2="284" y2="82" stroke="var(--rule)"/>
+                <circle cx="46" cy="72" r="2" fill="var(--ink-3)" stroke="none"/>
+                <circle cx="55" cy="72" r="2" fill="var(--ink-3)" stroke="none"/>
+                <text x="70" y="75" fill="var(--ink-3)" stroke="none">TERMINAL</text>
+                <text x="48" y="104" fill="var(--ink-2)" stroke="none">&gt; quickshell -c kana</text>
+                <line x1="48" y1="120" x2="210" y2="120" stroke="var(--rule)"/>
+                <line x1="48" y1="134" x2="170" y2="134" stroke="var(--rule)"/>
+                <line x1="48" y1="148" x2="236" y2="148" stroke="var(--rule)"/>
+                <line x1="48" y1="162" x2="140" y2="162" stroke="var(--rule)"/>
+                <rect x="48" y="176" width="7" height="11" fill="var(--accent)" stroke="none"/>
+                <!-- window B -->
+                <rect x="236" y="120" width="250" height="150" fill="var(--bg)" stroke="var(--accent)"/>
+                <line x1="236" y1="140" x2="486" y2="140" stroke="var(--rule)"/>
+                <text x="250" y="133" fill="var(--accent)" stroke="none">SYSTEM</text>
+                <rect x="252" y="214" width="14" height="40" fill="var(--ink-3)" stroke="none" opacity=".55"/>
+                <rect x="274" y="196" width="14" height="58" fill="var(--ink-3)" stroke="none" opacity=".55"/>
+                <rect x="296" y="228" width="14" height="26" fill="var(--ink-3)" stroke="none" opacity=".55"/>
+                <rect x="318" y="180" width="14" height="74" fill="var(--accent)" stroke="none"/>
+                <rect x="340" y="206" width="14" height="48" fill="var(--ink-3)" stroke="none" opacity=".55"/>
+                <line x1="380" y1="164" x2="468" y2="164" stroke="var(--rule)"/>
+                <line x1="380" y1="180" x2="440" y2="180" stroke="var(--rule)"/>
+                <line x1="380" y1="196" x2="458" y2="196" stroke="var(--rule)"/>
+                <!-- dock -->
+                <polygon points="168,292 340,292 352,304 352,318 156,318 156,304" fill="var(--bg)" stroke="var(--ink-3)"/>
+                <rect x="176" y="299" width="12" height="12" stroke="var(--ink-3)"/>
+                <rect x="200" y="299" width="12" height="12" stroke="var(--ink-3)"/>
+                <rect x="224" y="299" width="12" height="12" fill="var(--accent)" stroke="none"/>
+                <rect x="248" y="299" width="12" height="12" stroke="var(--ink-3)"/>
+                <rect x="272" y="299" width="12" height="12" stroke="var(--ink-3)"/>
+                <rect x="296" y="299" width="12" height="12" stroke="var(--ink-3)"/>
+              </svg>
+            </div>
+            <figcaption class="eyebrow"><span lang="ja">奏</span><span>A system of my own</span></figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="journal">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div>
+            <p class="eyebrow">02 / The Journal</p>
+            <h2>Notes from the <em>process.</em></h2>
+          </div>
+          <p class="eyebrow tagline">Thoughts, logs &amp; discoveries.</p>
+        </div>
+
+        <div class="rows reveal" id="home-entries">
+          <a class="row" href="journal/">
+            <span class="row-no">001</span>
+            <span class="row-meta eyebrow"><span>Notes</span><span>Nov 2026</span></span>
+            <span class="row-body"><span class="row-title">The beginning of something.</span></span>
+            <span class="row-arrow" aria-hidden="true">↗</span>
+          </a>
+        </div>
+        <div class="more">
+          <span class="eyebrow">More thoughts, when they arrive.</span>
+          <a class="back" href="journal/">The archive →</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="reveal">
+          <p class="eyebrow">03 / A little about me</p>
+          <div class="statement">
+            <h2>Curious by nature. <em>Driven by possibilities.</em></h2>
+            <div>
+              <p>I'm on a journey to create all the stuff that I had only ever dreamed of. Be it a linux desktop shell, a game, or something else. Let's build together, one mistake at a time.</p>
+              <a class="cta" href="about/">More about me <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span class="eyebrow">Atelier—Zero.</span>
+      <span class="eyebrow">© 2026</span>
+    </div>
+  </footer>
+
+  <script src="assets/js/markdown.js"></script>
+  <script src="assets/js/entries.js"></script>
+  <script src="assets/js/home.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
